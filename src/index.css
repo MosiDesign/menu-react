@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+body{
+  height: 100vh;
+  background-color: #F1F5F8;
+  font-family: 'Open Sans Light', sans-serif;
+}
+
+#root{
+  height: 100%;
+}
+
+.btn-menu{
+  animation: btnScale 2s ease 1s infinite;
+}
+
+@keyframes btnScale {
+    0% {
+		transform: scale(0.8);
+	}
+
+	50% {
+		transform: scale(1);
+	}
+
+	100% {
+		transform: scale(0.8);
+	}
+}
+
+.slider {
+  transform: translateX(-100%);
+}
